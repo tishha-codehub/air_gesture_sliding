@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Air Gesture Slider</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- MediaPipe -->
+<script src="https://unpkg.com/@mediapipe/hands/hands.js"></script>
+<script src="https://unpkg.com/@mediapipe/camera_utils/camera_utils.js"></script>
+</head>
+
+<body>
+<div id="top-bar">This is a demo for sliding images without touch or mouse</div>
+
+  <!-- Title -->
+  <div id="title">Gesture Controlled Image Slider</div>
+
+  <!-- Webcam (hidden or low opacity) -->
+  <video id="video" autoplay playsinline></video>
+
+  <!-- Hand Cursor -->
+  <div id="cursor"></div>
+
+  <!-- Slider -->
+  <div id="slider">
+  <div id="track">
+
+    <div class="card">
+      <img src="assets/images/img1.jpg">
+      <p>Image 1</p>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/img2.jpg">
+      <p>Image 2</p>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/img3.jpg">
+      <p>Image 3</p>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/img4.jpg">
+      <p>Image 4</p>
+    </div>
+
+    <div class="card">
+      <img src="assets/images/img5.jpg">
+      <p>Image 5</p>
+    </div>
+    <div class="card">
+      <img src="assets/images/img6.jpg">
+      <p>Image 6</p>
+    </div>
+    <div class="card">
+      <img src="assets/images/img7.jpg">
+      <p>Image 7</p>
+    </div>
+    <div class="card">
+      <img src="assets/images/img8.jpg">
+      <p>Image 8</p>
+    </div>
+    <div class="card">
+      <img src="assets/images/img9.jpg">
+      <p>Image 9</p>
+    </div>
+    <div class="card">
+      <img src="assets/images/img10.jpg">
+      <p>Image 10</p>
+    </div>
+
+  </div>
+</div>
+<div id="focus-line"></div>
+<div id="bottom-bar"></div>
+  <!-- JS -->
+  <script src="app.js"></script>
+
+</body>
+</html>
