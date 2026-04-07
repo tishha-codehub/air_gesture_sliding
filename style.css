@@ -34,7 +34,8 @@ video {
 /* Track */
 #track {
   display: flex;
-  justify-content: center;
+  padding-left: calc(50vw - 130px);
+  /* justify-content: center; */
   align-items: center;
   gap: 30px;
 }
